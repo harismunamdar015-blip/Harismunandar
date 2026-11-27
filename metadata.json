@@ -1,0 +1,8 @@
+{
+  "name": "Remix RestoKu",
+  "description": "Modern minimalist restaurant web application with online menu ordering, cart, checkout, and full-stack admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
